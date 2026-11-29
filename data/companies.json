@@ -1207,6 +1207,90 @@
       "name": "Ebanx",
       "via": "discover",
       "found": "2026-11-27"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "luminorbank",
+      "name": "Luminor Group",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "encora10",
+      "name": "Encora10",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "knowmadmood",
+      "name": "knowmad mood",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "encuadrado.na",
+      "name": "Encuadrado",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "workable",
+      "slug": "tiger-analytics",
+      "name": "Tiger Analytics Inc.",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "workable",
+      "slug": "uptalent-dot-i-o",
+      "name": "Uptalent.io",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "workable",
+      "slug": "sideinc",
+      "name": "Side",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "shotgun",
+      "name": "Shotgun",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "combineglobalrecruitment.na",
+      "name": "Combine Global Recruitment",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "tgp-demo.na",
+      "name": "TGP",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "nubox",
+      "name": "Nubox",
+      "via": "discover",
+      "found": "2026-11-29"
+    },
+    {
+      "ats": "workable",
+      "slug": "upstream",
+      "name": "Upstream",
+      "via": "discover",
+      "found": "2026-11-29"
     }
   ]
 }
