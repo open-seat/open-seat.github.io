@@ -1291,6 +1291,27 @@
       "name": "Upstream",
       "via": "discover",
       "found": "2026-11-29"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "virtasant",
+      "name": "Virtasant",
+      "via": "discover",
+      "found": "2026-11-30"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "invgate",
+      "name": "Invgate",
+      "via": "discover",
+      "found": "2026-11-30"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "interbrand",
+      "name": "Interbrand",
+      "via": "discover",
+      "found": "2026-11-30"
     }
   ]
 }
