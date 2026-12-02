@@ -1312,6 +1312,34 @@
       "name": "Interbrand",
       "via": "discover",
       "found": "2026-11-30"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "life360",
+      "name": "Life360",
+      "via": "discover",
+      "found": "2026-12-02"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lyft",
+      "name": "Lyft",
+      "via": "discover",
+      "found": "2026-12-02"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "litify",
+      "name": "Litify",
+      "via": "discover",
+      "found": "2026-12-02"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "logos",
+      "name": "Logos",
+      "via": "discover",
+      "found": "2026-12-02"
     }
   ]
 }
