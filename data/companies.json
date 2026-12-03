@@ -1340,6 +1340,41 @@
       "name": "Logos",
       "via": "discover",
       "found": "2026-12-02"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "powerdigitalmarketing",
+      "name": "Powerdigitalmarketing",
+      "via": "discover",
+      "found": "2026-12-03"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "nttdatausa",
+      "name": "Nttdatausa",
+      "via": "discover",
+      "found": "2026-12-03"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "nimblegravity",
+      "name": "Nimblegravity",
+      "via": "discover",
+      "found": "2026-12-03"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "protonai",
+      "name": "Protonai",
+      "via": "discover",
+      "found": "2026-12-03"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "openfx",
+      "name": "Openfx",
+      "via": "discover",
+      "found": "2026-12-03"
     }
   ]
 }
