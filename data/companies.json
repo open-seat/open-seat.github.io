@@ -1375,6 +1375,27 @@
       "name": "Openfx",
       "via": "discover",
       "found": "2026-12-03"
+    },
+    {
+      "ats": "ashby",
+      "slug": "anyone-ai",
+      "name": "Anyone Ai",
+      "via": "discover",
+      "found": "2026-12-05"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Addi",
+      "name": "Addi",
+      "via": "discover",
+      "found": "2026-12-05"
+    },
+    {
+      "ats": "bamboohr",
+      "slug": "eventmobi",
+      "name": "Eventmobi",
+      "via": "discover",
+      "found": "2026-12-05"
     }
   ]
 }
