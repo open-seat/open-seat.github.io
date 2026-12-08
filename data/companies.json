@@ -1424,6 +1424,83 @@
       "name": "Cardless",
       "via": "discover",
       "found": "2026-12-07"
+    },
+    {
+      "ats": "ashby",
+      "slug": "fal-ai",
+      "name": "Fal Ai",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "workable",
+      "slug": "bolderapps",
+      "name": "Bolder Apps",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "truelogic",
+      "name": "Truelogic",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "river",
+      "name": "River",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "workable",
+      "slug": "alabama-solutions",
+      "name": "Alabama Solutions",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "workable",
+      "slug": "azumo",
+      "name": "Azumo",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "workable",
+      "slug": "commercial-lending",
+      "name": "World Business Lenders, LLC",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "higgsfieldai",
+      "name": "Higgsfieldai",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ibotta",
+      "name": "Ibotta",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "nubank",
+      "name": "Nubank",
+      "via": "discover",
+      "found": "2026-12-08"
+    },
+    {
+      "ats": "ashby",
+      "slug": "reflow",
+      "name": "Reflow",
+      "via": "discover",
+      "found": "2026-12-08"
     }
   ]
 }
