@@ -1501,6 +1501,41 @@
       "name": "Reflow",
       "via": "discover",
       "found": "2026-12-08"
+    },
+    {
+      "ats": "workable",
+      "slug": "covergo",
+      "name": "CoverGo",
+      "via": "discover",
+      "found": "2026-12-11"
+    },
+    {
+      "ats": "workable",
+      "slug": "crossbordertalents",
+      "name": "Cross Border Talents",
+      "via": "discover",
+      "found": "2026-12-11"
+    },
+    {
+      "ats": "workable",
+      "slug": "flosum",
+      "name": "Flosum",
+      "via": "discover",
+      "found": "2026-12-11"
+    },
+    {
+      "ats": "workable",
+      "slug": "imachines",
+      "name": "Intuition Machines, Inc.",
+      "via": "discover",
+      "found": "2026-12-11"
+    },
+    {
+      "ats": "workable",
+      "slug": "devpro",
+      "name": "Dev.Pro",
+      "via": "discover",
+      "found": "2026-12-11"
     }
   ]
 }
