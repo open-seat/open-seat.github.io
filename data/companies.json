@@ -1536,6 +1536,48 @@
       "name": "Dev.Pro",
       "via": "discover",
       "found": "2026-12-11"
+    },
+    {
+      "ats": "workable",
+      "slug": "recargapay",
+      "name": "RecargaPay",
+      "via": "discover",
+      "found": "2026-12-12"
+    },
+    {
+      "ats": "workable",
+      "slug": "pairedrecruiting",
+      "name": "Paired",
+      "via": "discover",
+      "found": "2026-12-12"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wargamingen",
+      "name": "Wargamingen",
+      "via": "discover",
+      "found": "2026-12-12"
+    },
+    {
+      "ats": "workable",
+      "slug": "laravel",
+      "name": "Laravel",
+      "via": "discover",
+      "found": "2026-12-12"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "securityscorecard",
+      "name": "Securityscorecard",
+      "via": "discover",
+      "found": "2026-12-12"
+    },
+    {
+      "ats": "workable",
+      "slug": "mira-construction-l-dot-l-c-1",
+      "name": "MIRA L.L.C",
+      "via": "discover",
+      "found": "2026-12-12"
     }
   ]
 }
