@@ -1578,6 +1578,27 @@
       "name": "MIRA L.L.C",
       "via": "discover",
       "found": "2026-12-12"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cortex",
+      "name": "Cortex",
+      "via": "discover",
+      "found": "2026-12-13"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "counterpart",
+      "name": "Counterpart",
+      "via": "discover",
+      "found": "2026-12-13"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "ioet.na",
+      "name": "ioet",
+      "via": "discover",
+      "found": "2026-12-13"
     }
   ]
 }
