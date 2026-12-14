@@ -1599,6 +1599,62 @@
       "name": "ioet",
       "via": "discover",
       "found": "2026-12-13"
+    },
+    {
+      "ats": "workable",
+      "slug": "zipdev",
+      "name": "Zipdev",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "workable",
+      "slug": "zyte",
+      "name": "Zyte",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "enumerate",
+      "name": "Enumerate",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "workable",
+      "slug": "wecloneyou",
+      "name": "We Clone You",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "workable",
+      "slug": "wifi-tribe",
+      "name": "WiFi Tribe",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "workable",
+      "slug": "satori-analytics-1",
+      "name": "Satori Analytics",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "workable",
+      "slug": "scalepex",
+      "name": "Scalepex",
+      "via": "discover",
+      "found": "2026-12-14"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "eqvilentjobs",
+      "name": "Eqvilentjobs",
+      "via": "discover",
+      "found": "2026-12-14"
     }
   ]
 }
