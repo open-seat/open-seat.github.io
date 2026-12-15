@@ -547,6 +547,19 @@ body{background:#08090B;font:400 15px/1.55 var(--body)}
   .alert-link{margin-top:9px}
 }
 
+/* pulido: en telefono cada aviso ocupa menos alto. Guardar y fecha suben a la derecha del titulo;
+   la fuente queda en el detalle. Con el filtro "Desde Argentina" activo, la etiqueta azul no se repite en cada fila. */
+@media (max-width:900px){
+  .row{grid-template-columns:36px minmax(0,1fr) auto;gap:10px 12px}
+  .side{grid-column:3;grid-row:1;flex-direction:column;align-items:flex-end;justify-content:flex-start;gap:6px;padding-top:0}
+  .side .src{display:none}
+  .save{padding:10px;margin:-8px -8px -4px}
+}
+@media (max-width:360px){
+  .logo{letter-spacing:.06em;gap:6px}
+  .nav a{padding:8px 4px;font-size:11px;letter-spacing:0}
+}
+
 </style>
 </head>
 <body>
@@ -740,14 +753,14 @@ function arTag(j){
 const bookmark='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
 const bookmarkO='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
 
-function rowHTML(j,active){
+function rowHTML(j,active,quiet){
   const on=saved.has(j.id);
   return `<li><div class="row${active?" active":""}" role="button" tabindex="0" data-id="${esc(j.id)}" aria-label="${esc(j.t)} en ${esc(j.c)}">
     <div class="mark" style="background:${hue(j.c)}" aria-hidden="true">${esc(j.c[0])}</div>
     <div>
       <h3>${esc(j.t)}</h3>
       <div class="co">${esc(j.c)}</div>
-      <div class="tags">${arTag(j)}<span class="tag">${esc(j.mod)}</span>${j.lvl!=="any"?`<span class="tag lvl">${LVL[j.lvl]}</span>`:""}${j.type==="Freelance"||j.type==="Contractor"?`<span class="tag">${j.type}</span>`:""}</div>
+      <div class="tags">${quiet&&j.ar===true?"":arTag(j)}<span class="tag">${esc(j.mod)}</span>${j.lvl!=="any"?`<span class="tag lvl">${LVL[j.lvl]}</span>`:""}${j.type==="Freelance"||j.type==="Contractor"?`<span class="tag">${j.type}</span>`:""}</div>
     </div>
     <div class="side">
       <button class="save" data-save="${esc(j.id)}" aria-pressed="${on}" aria-label="${on?"Quitar de guardados":"Guardar aviso"}">${on?bookmark:bookmarkO}</button>
@@ -873,7 +886,7 @@ function renderList(){
   st.page=Math.min(Math.max(1,st.page||1),pages);
   const from=(st.page-1)*PAGE_SIZE, slice=list.slice(from,from+PAGE_SIZE);
   $("count").textContent=list.length===1?"1 aviso":`${list.length.toLocaleString("es-AR")} avisos`;
-  $("list").innerHTML=list.length?slice.map(j=>rowHTML(j,j.id===st.open)).join(""):
+  $("list").innerHTML=list.length?slice.map(j=>rowHTML(j,j.id===st.open,st.ar)).join(""):
     `<li class="empty"><strong>No hay avisos con esa combinación</strong>Probá con otro nivel, ampliá la fecha o mostrá también los de otros países.<br><button class="btn" id="empty-reset">Limpiar filtros</button></li>`;
   const pg=$("pager");
   if(pages<=1){pg.innerHTML="";pg.hidden=true}
