@@ -1655,6 +1655,20 @@
       "name": "Eqvilentjobs",
       "via": "discover",
       "found": "2026-12-14"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lokainc",
+      "name": "Lokainc",
+      "via": "discover",
+      "found": "2026-12-16"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lovelytics",
+      "name": "Lovelytics",
+      "via": "discover",
+      "found": "2026-12-16"
     }
   ]
 }
