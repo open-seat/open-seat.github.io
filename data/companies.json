@@ -1669,6 +1669,41 @@
       "name": "Lovelytics",
       "via": "discover",
       "found": "2026-12-16"
+    },
+    {
+      "ats": "recruitee",
+      "slug": "causalens",
+      "name": "causaLens",
+      "via": "discover",
+      "found": "2026-12-17"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sensor-tower",
+      "name": "Sensor Tower",
+      "via": "discover",
+      "found": "2026-12-17"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Skydropx",
+      "name": "Skydropx",
+      "via": "discover",
+      "found": "2026-12-17"
+    },
+    {
+      "ats": "ashby",
+      "slug": "dualentry",
+      "name": "Dualentry",
+      "via": "discover",
+      "found": "2026-12-17"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lancedb",
+      "name": "Lancedb",
+      "via": "discover",
+      "found": "2026-12-17"
     }
   ]
 }
