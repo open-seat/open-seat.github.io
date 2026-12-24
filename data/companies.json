@@ -1718,6 +1718,41 @@
       "name": "Castaigroupinc",
       "via": "discover",
       "found": "2026-12-23"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "consensys",
+      "name": "Consensys",
+      "via": "discover",
+      "found": "2026-12-24"
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "keyruscolombia",
+      "name": "Keyrus Colombia",
+      "via": "discover",
+      "found": "2026-12-24"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "captify",
+      "name": "Captify",
+      "via": "discover",
+      "found": "2026-12-24"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "catchcreationllc",
+      "name": "Catchcreationllc",
+      "via": "discover",
+      "found": "2026-12-24"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "clever",
+      "name": "Clever",
+      "via": "discover",
+      "found": "2026-12-24"
     }
   ]
 }
