@@ -1753,6 +1753,69 @@
       "name": "Clever",
       "via": "discover",
       "found": "2026-12-24"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "distantjob",
+      "name": "Distantjob",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "enveritas",
+      "name": "Enveritas",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "boosta",
+      "name": "Boosta",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "prolific",
+      "name": "Prolific",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "testlio",
+      "name": "Testlio",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "craftsman",
+      "name": "Craftsman",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "defuselabs",
+      "name": "Defuselabs",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ocadogroup",
+      "name": "Ocadogroup",
+      "via": "discover",
+      "found": "2026-12-25"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "name": "Roblox",
+      "via": "discover",
+      "found": "2026-12-25"
     }
   ]
 }
